@@ -102,8 +102,7 @@ python -c "h='6d676a6c50434a5f42467459531e18741b531969745d4e59424d424e4f560b570b
 
 <div align="center">
 
-<!-- After first Actions run, replace src with: https://raw.githubusercontent.com/Hatim-Rx53/Hatim-Rx53/output/github-contribution-grid-snake-dark.svg -->
-<img src="assets/snake-placeholder.svg" alt="AMOLED Contribution Snake" width="100%" />
+<img src="https://raw.githubusercontent.com/Hatim-Rx53/Hatim-Rx53/output/github-contribution-grid-snake-dark.svg" alt="AMOLED Contribution Snake" width="100%" />
 
 <br/><br/>
 
