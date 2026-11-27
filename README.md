@@ -1,21 +1,113 @@
-# 💫 About Me:
-hatim@terminal:$ whoami<br>> Hatim Rampurawala | Student Developer & Security Enthusiast<br><br>hatim@terminal:$ cat interests.txt<br>- Software Engineering & Automation (Python, C/C++)<br>- Cybersecurity & Ethical Hacking<br>- Full-Stack Development & Data Tools<br><br>hatim@terminal:~$ echo $CURRENT_STATUS<br>"Always experimenting, learning new concepts, and shipping code."
+<div align="center">
 
+<img src="assets/cyber-header.svg" alt="Hatim Rampurawala - Cybersecurity &amp; Frontend Engineering" width="100%" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/hatim-rampurawala-641353327/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hatimrampurawala9@outlook.com) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-hatimxrampurawala.qzz.io-E53935?style=for-the-badge&logo=vercel&logoColor=white&labelColor=050505)](https://hatimxrampurawala.qzz.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-18181b?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050505)](https://www.linkedin.com/in/hatim-rampurawala-641353327/)
+[![Email](https://img.shields.io/badge/Email-Contact-18181b?style=for-the-badge&logo=gmail&logoColor=E53935&labelColor=050505)](mailto:hatimrampurawala9@outlook.com)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Hatim-Rx53&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Hatim-Rx53&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Hatim-Rx53&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Hatim-Rx53&theme=transparent&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+</div>
 
 ---
+
+### Interactive Terminal Hub
+
+<details open>
+<summary><code>~/hatim/whoami</code> — Identity &amp; Focus</summary>
+
+```yaml
+handle: Hatim-Rx53
+role: Frontend Engineer & Creative Technologist
+focus:
+  - Useful software development & interactive web architecture
+  - Offensive/defensive cybersecurity & cryptographic tooling
+portfolio: https://hatimxrampurawala.qzz.io
+```
+
+</details>
+
+<details>
+<summary><code>~/hatim/projects --preview</code> — Flagship Builds</summary>
+
+| Project | Architecture &amp; Highlights | Live Deployment |
+| :--- | :--- | :--- |
+| **Portfolio v2** | Next.js App Router, AMOLED design system, custom typography &amp; motion | [hatimxrampurawala.qzz.io](https://hatimxrampurawala.qzz.io) |
+| **StreamIt** | Low-latency media streaming interface with modular player &amp; responsive UI | [Live Preview](https://hatimxrampurawala.qzz.io) |
+
+</details>
+
+<details>
+<summary><code>~/hatim/capabilities --matrix</code> — Stack &amp; Tooling</summary>
+
+| Domain | Stack |
+| :--- | :--- |
+| **Frontend** | TypeScript, React, Next.js, Tailwind CSS, SVG/CSS Motion |
+| **Backend &amp; Systems** | Node.js, Python, REST/WebSockets, Linux |
+| **Security** | Packet Analysis, Applied Cryptography, Web AppSec |
+
+</details>
+
+<details>
+<summary><code>~/hatim/credentials --verify</code> — Experience &amp; Education</summary>
+
+- **Goldman Sachs** — Software Engineering Virtual Experience &amp; Technical Credential
+- **IIT Bombay** — Academic &amp; Technical Engineering Credential
+
+</details>
+
+---
+
+### Cryptographic CTF Challenge
+
+<details>
+<summary><code>~/security/decrypt-packet</code> — Intercepted Payload (Click to Inspect)</summary>
+
+```text
+Source: 192.168.1.53 -> Dest: 10.0.0.1 | Proto: RAW-XOR
+Payload (hex):
+6d 67 6a 6c 50 43 4a 5f 42 46 74 59 53 1e 18 74
+1b 53 19 69 74 5d 4e 59 42 4d 42 4e 4f 56 0b 57
+0b 4e 46 4a 42 47 11 0b 17 52 44 5e 6b 4f 44 46
+4a 42 45 05 48 44 46 15
+```
+
+<details>
+<summary>Clue 1 — Encoding</summary>
+Not everything in raw text is plain text; look for standard 8-bit hex bytes.
+</details>
+
+<details>
+<summary>Clue 2 — Key</summary>
+Single-byte XOR key = standard port for HTTPS minus 400.
+</details>
+
+<details>
+<summary>Spoiler — Decoded Flag &amp; One-Line Verifier</summary>
+
+```text
+FLAG{hatim_rx53_0x2B_verified} | email: <you@domain.com>
+```
+
+```bash
+python -c "h='6d676a6c50434a5f42467459531e18741b531969745d4e59424d424e4f560b570b4e464a4247110b1752445e6b4f44464a42450548444615';print(''.join(chr(int(h[i:i+2],16)^0x2B) for i in range(0,len(h),2)))"
+```
+
+</details>
+
+</details>
+
+---
+
+### Live Telemetry
+
+<div align="center">
+
+<!-- After first Actions run, replace src with: https://raw.githubusercontent.com/Hatim-Rx53/Hatim-Rx53/output/github-contribution-grid-snake-dark.svg -->
+<img src="assets/snake-placeholder.svg" alt="AMOLED Contribution Snake" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Hatim-Rx53&show_icons=true&bg_color=050505&border_color=27272a&title_color=E53935&icon_color=E53935&text_color=a1a1aa&hide_border=false" alt="Hatim-Rx53 GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hatim-Rx53&layout=compact&bg_color=050505&border_color=27272a&title_color=E53935&text_color=a1a1aa&hide_border=false" alt="Hatim-Rx53 Top Languages" height="165" />
+
+</div>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 130" width="850" height="130" role="img" aria-label="AMOLED Contribution Snake Placeholder">
+  <rect width="850" height="130" rx="8" fill="#050505" stroke="#27272a" stroke-width="1"/>
+  <g fill="#18181b">
+    <rect x="30" y="24" width="12" height="12" rx="2"/>
+    <rect x="48" y="24" width="12" height="12" rx="2"/>
+    <rect x="66" y="24" width="12" height="12" rx="2"/>
+    <rect x="84" y="24" width="12" height="12" rx="2"/>
+    <rect x="102" y="24" width="12" height="12" rx="2"/>
+    <rect x="30" y="42" width="12" height="12" rx="2"/>
+    <rect x="48" y="42" width="12" height="12" rx="2" fill="#7f1d1d"/>
+    <rect x="66" y="42" width="12" height="12" rx="2" fill="#b91c1c"/>
+    <rect x="84" y="42" width="12" height="12" rx="2" fill="#dc2626"/>
+    <rect x="102" y="42" width="12" height="12" rx="2" fill="#ef4444"/>
+    <rect x="120" y="42" width="12" height="12" rx="2" fill="#E53935"/>
+    <rect x="138" y="42" width="12" height="12" rx="2"/>
+    <rect x="156" y="42" width="12" height="12" rx="2"/>
+    <rect x="174" y="42" width="12" height="12" rx="2"/>
+    <rect x="192" y="42" width="12" height="12" rx="2"/>
+    <rect x="30" y="60" width="12" height="12" rx="2"/>
+    <rect x="48" y="60" width="12" height="12" rx="2"/>
+    <rect x="120" y="60" width="12" height="12" rx="2" fill="#E53935"/>
+    <rect x="138" y="60" width="12" height="12" rx="2" fill="#ef4444"/>
+    <rect x="156" y="60" width="12" height="12" rx="2" fill="#dc2626"/>
+    <rect x="174" y="60" width="12" height="12" rx="2" fill="#b91c1c"/>
+    <rect x="192" y="60" width="12" height="12" rx="2" fill="#7f1d1d"/>
+    <rect x="210" y="60" width="12" height="12" rx="2"/>
+    <rect x="30" y="78" width="12" height="12" rx="2"/>
+    <rect x="48" y="78" width="12" height="12" rx="2"/>
+    <rect x="66" y="78" width="12" height="12" rx="2"/>
+  </g>
+  <text x="260" y="58" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">CONTRIBUTION SNAKE // AWAITING FIRST ACTION RUN</text>
+  <text x="260" y="80" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Run .github/workflows/snake.yml, then swap README src to the output branch SVG.</text>
+</svg>

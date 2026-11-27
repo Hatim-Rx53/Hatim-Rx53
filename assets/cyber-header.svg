@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 180" width="850" height="180" role="img" aria-label="Hatim Rampurawala - Frontend Engineer and Creative Technologist">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#18181b" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E53935" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E53935" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E53935" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="canvasClip">
+      <rect width="850" height="180" rx="10"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .scanline { animation: scan 4.5s linear infinite; }
+      .cursor { animation: blink 1s steps(2, start) infinite; }
+      .hex-layer { animation: hexOut 2.2s steps(1, end) forwards; }
+      .title-layer { opacity: 0; animation: titleIn 2.2s steps(1, end) forwards; }
+      @keyframes scan {
+        0% { transform: translateY(-48px); }
+        100% { transform: translateY(190px); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes hexOut {
+        0% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+      @keyframes titleIn {
+        0%, 84% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <rect width="850" height="180" fill="#050505"/>
+    <rect width="850" height="180" fill="url(#grid)"/>
+
+    <!-- Corner brackets -->
+    <path d="M 18 32 L 18 18 L 32 18" fill="none" stroke="#E53935" stroke-width="2"/>
+    <path d="M 818 18 L 832 18 L 832 32" fill="none" stroke="#E53935" stroke-width="2"/>
+    <path d="M 18 148 L 18 162 L 32 162" fill="none" stroke="#E53935" stroke-width="2"/>
+    <path d="M 818 162 L 832 162 L 832 148" fill="none" stroke="#E53935" stroke-width="2"/>
+
+    <!-- Top status bar -->
+    <text x="40" y="42" fill="#71717a" font-size="11" class="mono">SYS://HATIM-RX53</text>
+    <circle cx="770" cy="38" r="4" fill="#E53935"/>
+    <text x="782" y="42" fill="#ff4d4d" font-size="11" class="mono">ONLINE</text>
+
+    <!-- Hex decryption -> Title -->
+    <text x="40" y="96" fill="#E53935" font-size="30" font-weight="700" letter-spacing="3" class="mono hex-layer">0x48 0x41 0x54 0x49 0x4D // DECRYPTING...</text>
+    <text x="40" y="96" fill="#fafafa" font-size="32" font-weight="700" letter-spacing="3" class="mono title-layer">HATIM RAMPURAWALA<tspan fill="#E53935" class="cursor">_</tspan></text>
+
+    <!-- Subtitle -->
+    <text x="40" y="132" fill="#a1a1aa" font-size="14" class="mono">
+      <tspan fill="#E53935">&gt;</tspan> Frontend Engineer &amp; Creative Technologist <tspan fill="#52525b">//</tspan> Cybersecurity
+    </text>
+
+    <!-- Scanline sweep -->
+    <rect x="0" y="0" width="850" height="44" fill="url(#scanGrad)" class="scanline"/>
+    <rect width="850" height="180" rx="10" fill="none" stroke="#27272a" stroke-width="1.5"/>
+  </g>
+</svg>
